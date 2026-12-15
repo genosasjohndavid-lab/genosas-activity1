@@ -1,0 +1,260 @@
+
+/* ==============================
+   DISCOVER LOBOC - MAIN CSS
+   Modern Tropical Tourism Theme
+================================ */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8F6EF;
+    color: #26382D;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: #174D35;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #E8B85C;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    background:
+        linear-gradient(rgba(10, 40, 25, 0.55),
+        rgba(10, 40, 25, 0.55)),
+        url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e')
+        center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 10%;
+    color: white;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 68px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #F5F5F5;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: #E8B85C;
+    color: #174D35;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Main Sections */
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #174D35;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #59665D;
+    font-size: 16px;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Attractions */
+.attractions,
+.gallery {
+    background: #EDF2E9;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.14);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #174D35;
+    padding: 18px 18px 5px;
+    font-size: 20px;
+}
+
+.card p {
+    padding: 0 18px 22px;
+    font-size: 14px;
+}
+
+/* Gallery */
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #123C2A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+footer p {
+    color: #FFFFFF;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h2 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+}
